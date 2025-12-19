@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "transliterator-api",
+	"name": "cyrillic-to-latin",
 	"main": "src/index.js",
 	"compatibility_date": "2025-12-19",
 	"observability": {

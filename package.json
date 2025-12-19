@@ -1,6 +1,8 @@
 {
-	"name": "transliterator-api",
-	"version": "0.0.0",
+	"name": "cyrillic-to-latin",
+	"description": "A Cloudflare Workers API to transliterate text from Cyrillic to Latin",
+	"license": "MIT",
+	"version": "1.0.0",
 	"private": true,
 	"scripts": {
 		"deploy": "wrangler deploy",

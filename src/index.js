@@ -81,7 +81,7 @@ export const TRANSLITERATE = {
 export default {
 	async fetch(request) {
 		// Get the "string" query parameter from the URL
-		const string = new URL(request.url).searchParams.get("string").trim();
+		const string = new URL(request.url).searchParams.get("string")?.trim();
 
 		// Make sure the "string" query parameter is provided (and not just nothing)
 		if (!string)
